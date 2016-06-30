@@ -109,9 +109,9 @@ fi
 
 ### Extraction
 
-Just a shell script to process all files in a directory then output a .csv file.
+Just a shell script to process all files in a directory then output a .csv file which is list of MAC addresses.
 
-#### essidExtract_mac.sh
+#### extract_mac.sh
 
 ``` bash
 #!/bin/bash
@@ -139,12 +139,20 @@ done
 
 4. Location : Combination of two csv
 --
-Geo location is inserted with comparing ISO8061 from the mobile app and Epoch time from the pi.
+Geo location is inserted (Latitude and Longitude) to MAC address list. The location is calculated with comparing times from the mobile app and the Pi. Since the mobile app recorded time in ISO8601 format and the Pi in the epoch time, a Python script calculate geo location of middle point.
+
+![](https://lh3.googleusercontent.com/lzhFpvfpmrlJFdmcj75MLosTx4bYezC1pSWTllnYdOYHT44AlD4diPNrnHLhLKlPqoxC9JAmj5pP47T5OGwHQkP4V1VIy8AeYKFsahnvQ76nhZr58L7egbRGBdKEsZzdT1Tdu2w64H1gMJmuAgHSlYWhWz7c6csXGko9RcVD5WIoJAW0SfeXcjRANg2wJJ2_l0OUZMR8teh_dY8SYs5KFROh2T53s02lXkGkFp3UnNQybEIO-61NZnjoY_nWnYDeTfSULOuxN7pT4jvkdKaIdS439c1nrUvOQPB9SNM_iijYb7ABmCay87kzvmldlxy4V2twWNLSM1LABjnqWTFsyeQEOIAS9AfJPkkImy6I3pwpVXsPEkVftVVITP8QyN0IulcqBUJsZpuMf7ilDsK4XvivOlrCLeU0G2ER-jR7JB_lxhJKT8EOg4ep0beEQ3VfxiXnPHo4Pl-9sM63fUSZiSDEudzu2qES7133fFb4F0_Hw8bq4oVF-vO_zImN59z2zF8Iep6QnBdhx0wCqnzgijEfViZBVT0lF-Co1En7Jl2PkMszg13EVPAAc0bIXz6w9fe3-2y6vq60dXngreVgx8-ELKrYqxU=w640-h480-no)
+
 5. Drawing on Google map
 --
-Google map beautifully draw data from Google drive. Steps are followings.
+Google map draw data from Google drive. Steps are followings.
 Google Map > (Menu@Left Top) > Your places > MAPS > CREATE MAP > Import > Google Drive > "choose your .csv"...
 
 6. What's next?
 --
-Wifite? Aircrack-ng? Looking for another wireless? Well, my original motivation was finding IoT devices thus target was IEEE 802.15.4 or ZigBee signal. I hope see you again with advanced version.
+Wifite? Aircrack-ng? Well, my original motivation was finding IoT devices thus target was IEEE 802.15.4 or ZigBee signal. I hope see you again with advanced version.
+
+I have some bonus links for those who want to move straight forward.
+
+* http://lewiscomputerhowto.blogspot.jp/2014/06/how-to-hack-wpawpa2-wi-fi-with-kali.html
+* http://www.kalitutorials.net/2014/06/hack-wpa-2-psk-capturing-handshake.html
