@@ -21,7 +21,7 @@ https://drive.google.com/open?id=1TacgweZSb1_Dr1nuRZAWz2uydWM&usp=sharing
 
 ### Driver
 
-OS is Raspbian Light. Some dongle need install drivers and my choice "TL-WN722N" is also. Then I followed a post in the stackwoverflow.
+OS is Raspbian Light. Some dongle need to install drivers and my choice "TL-WN722N" is also. Then I followed a post.
 
 Install:
 `sudo apt-get update && apt-get install firmware-atheros`
@@ -50,7 +50,7 @@ $ wpa_passphrase myssid my_very_secret_passphrase
 http://stackoverflow.com/questions/17472941/tp-link-tl-wn722n-driver-for-debian7
 https://wiki.debian.org/WiFi/HowToUse#Command_Line
 
-2. Mobile app : GPS recorder
+2. Mobile app : GPS logger
 --
 I chose "GPS Logger for Android" for geo location recording. I just simply logged to .csv and smoothly send data to Google Drive. In my case maximum frequency was once in 8 sec.
 
