@@ -1,4 +1,4 @@
-This is a WiFi analyzer based on Raspberry Pi and a WiFi dongle. After two steps, on-line scanning and off-line analysing, ESSID are dropped in Google Map. For security reason, a part of ESSID is masked but technically any information (`iwlist scan`) can be extracted by modified off-line analysis script.
+This is a WiFi analyzer based on Raspberry Pi and a WiFi dongle. After two steps, on-line scanning and off-line analysing MAC addresses are dropped in Google Map. For security reason, a part of the address is masked but technically any information (`iwlist scan`) can be extracted by modified the off-line analysis script.
 
 In short, you will get like this.
 
