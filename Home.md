@@ -141,6 +141,8 @@ done
 
 4. Location : Combination of two csv
 --
+Because I don't have a GPS module for the Pi but almost every mobile phone have it. So this part explains how to append geo location recorded by the mobile app to the MAC address list.
+
 ![insert](https://raw.githubusercontent.com/takamatsu-shyo/Wifi-analyser-Pi/master/image/insert.png)
 
 Geo location is inserted (Latitude and Longitude) to MAC address list. The location is calculated with comparing times from the mobile app and the Pi. Since the mobile app recorded time in ISO8601 format and the Pi in the epoch time, a Python script calculate geo location of middle point.
